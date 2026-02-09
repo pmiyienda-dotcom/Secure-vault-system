@@ -1,0 +1,10 @@
+#!/bin/bash
+VAULT_DIR="$HOME/secure_vault"
+mkdir -p "$VAULT_DIR"
+echo "Welcome to the Encryption Keys Storage" > "$VAULT_DIR/keys.txt"
+echo "Welcome to the Secrets Storage System" > "$VAULT_DIR/secrets.txt"
+echo "Welcome to the Security Logs System" > "$VAULT_DIR/logs.txt"
+echo "✓ Secure Vault has been successfully created at: $VAULT_DIR"
+echo ""
+echo "Files created:"
+ls -l "$VAULT_DIR"
